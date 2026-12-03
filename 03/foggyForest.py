@@ -16,6 +16,7 @@ def partOne(inpu) :
         maxx=x-1
         maxy=len(i[:-1])-1
     nsquare=0
+    posd = set(posd)    # juste avant les boucles de comptage
     for p in posd :
         toc=[(p[0],k) for k in range(p[1] + 1, maxy + 1)]
         for t in toc :
@@ -46,6 +47,7 @@ def partTwo(inpu) :
         maxy=len(i[:-1])-1
     d=[]
     nsquare=0
+    posd = set(posd)    # juste avant les boucles de comptage
     for p in posd :
         d=[x for x in posd if x[1]>p[1] and x[0]>=p[0]]
         for t in d :
